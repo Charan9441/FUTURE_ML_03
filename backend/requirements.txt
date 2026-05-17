@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+spacy
+nltk
+scikit-learn
+pdfplumber
+PyMuPDF
+SQLAlchemy
+python-multipart
+python-dotenv
+pandas

@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+ENV/
+
+# Datasets
+datasets/resumes/*
+!datasets/resumes/.gitkeep
+datasets/job_descriptions/*
+!datasets/job_descriptions/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
