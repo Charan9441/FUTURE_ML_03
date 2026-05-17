@@ -79,3 +79,4 @@ This project demonstrates end-to-end Machine Learning deployment:
 2. **NLP**: Building a local pipeline without relying on paid APIs.
 3. **Algorithms**: Using TF-IDF vectorization and cosine similarity mathematics.
 4. **Full-Stack Integration**: Connecting a complex ML backend to a reactive frontend via REST APIs.
+
